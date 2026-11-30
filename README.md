@@ -38,7 +38,6 @@ Inspect what an AI coding assistant proposes — *before* it is written to disk 
 - [Documentation map](#documentation-map)
 - [Scope and honest limits](#scope-and-honest-limits)
 - [Roadmap](#roadmap)
-- [Team](#team)
 - [License and usage](#license-and-usage)
 
 ---
@@ -250,22 +249,10 @@ See **[Security Model](docs/SECURITY_MODEL.md)** and **[Roadmap](docs/ROADMAP.md
 
 Details in **[Roadmap](docs/ROADMAP.md)**.
 
-## Team
-
-Developed as a B.Tech final-year project.
-
-| Member | Role |
-| --- | --- |
-| **Abdulelah Alolofi** | Project lead |
-| **Ahmed Mohammed** | Team member |
-| **Ali Altam** | Team member |
-
-Detailed contributions are recorded in the project Black Book ([docs/reports](docs/reports/README.md)).
-
 ## License and usage
 
 © 2026 The AI Supply Chain Guardian team. All rights reserved.
 
-*Documentation last updated: December 2026.*
-
 This repository publishes documentation only. No license is granted to reproduce the system or its source code. Third-party tools, models and libraries referenced here remain under their own licenses. For academic review or collaboration enquiries, please open an issue.
+
+*Documentation last updated: December 2026.*
