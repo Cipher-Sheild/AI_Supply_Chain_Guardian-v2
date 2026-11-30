@@ -1,0 +1,6 @@
+# Documentation-only repository: ignore everything except docs and assets.
+*
+!*/
+!.gitignore
+!README.md
+!docs/**
