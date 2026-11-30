@@ -2,7 +2,7 @@
 
 | Document | Format | Description |
 | --- | --- | --- |
-| [Black Book (final project report)](BlackBook%20Final.docx) | DOCX | The complete B.Tech final project report (Black Book), including design, implementation, results and team contribution details |
+| [Black Book (final project report)](BlackBook%20Final.docx) | DOCX | The complete B.Tech final project report (Black Book), including design, implementation and results |
 | [Results of the entire project](Results%20of%20the%20entire%20project.pdf) | PDF | Consolidated historical results report |
 | [Guardian demo script](../demo/Guardian%20Demo%20Script.pdf) | PDF | Filming script for the live Copilot pre-write demonstration |
 | [Developer setup guide](../guides/Guardian_Developer_Setup_Guide.pdf) | PDF | Clone-to-run guide for the private source tree |

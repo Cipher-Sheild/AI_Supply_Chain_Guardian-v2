@@ -266,4 +266,6 @@ Detailed contributions are recorded in the project Black Book ([docs/reports](do
 
 © 2026 The AI Supply Chain Guardian team. All rights reserved.
 
+*Documentation last updated: December 2026.*
+
 This repository publishes documentation only. No license is granted to reproduce the system or its source code. Third-party tools, models and libraries referenced here remain under their own licenses. For academic review or collaboration enquiries, please open an issue.
